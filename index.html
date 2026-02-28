@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Assignment 10 — CRUD Todo App</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" async></script>
+</head>
+<body>
+  <header class="header">
+    <h1>Todo App</h1>
+  </header>
+
+  <main class="container">
+    <!-- Task 1: Input + Add Button + Empty UL -->
+    <section class="add-bar" aria-label="Add task">
+      <input id="taskInput" type="text" placeholder="Add a new task…" aria-label="New task"/>
+      <button id="addBtn" type="button" class="btn primary">Add Task</button>
+      <button id="clearAllBtn" type="button" class="btn danger">Clear All Tasks</button>
+    </section>
+
+    <ul id="todoList" class="todo" aria-label="Tasks list"></ul>
+  </main>
+
+  <footer class="footer">
+    <small>Assignment 10 — DOM + Events + Local Storage + Dynamic UI</small>
+  </footer>
+
+  
+</body>
+</html>
